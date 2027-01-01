@@ -129,9 +129,9 @@ npm run build
 
 | Name | GitHub | Role |
 | --- | --- | --- |
-| **Anbuselvan Sathish** | [@anbuselvan1519](https://github.com/anbuselvan1519) | Project Lead & Full-Stack / Pipeline Architecture |
-| **Srivatsan Venkatesan** | [@Srivatsan0405](https://github.com/Srivatsan0405) | Core Contributor |
-| **Loshini Gnanasekaran** | [@Loshini2301](https://github.com/Loshini2301) | Core Contributor |
+| **Anbuselvan Sathish** | [@anbuselvan1519](https://github.com/anbuselvan1519) | Project Lead & Migration Pipeline Architecture |
+| **Srivatsan Venkatesan** | [@Srivatsan0405](https://github.com/Srivatsan0405) | Backend Architecture & Core Services Engineer |
+| **Loshini Gnanasekaran** | [@Loshini2301](https://github.com/Loshini2301) | Database & Frontend Engineer |
 
 ---
 
